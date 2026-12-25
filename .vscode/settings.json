@@ -14,8 +14,8 @@
             "port": 5432,
             "driver": "PostgreSQL",
             "name": "Render PostgreSQL",
-            "database": "atlas_ai_xgsw",
-            "username": "atlas_user"
+            "database": "nexa_ai_xgsw",
+            "username": "nexa_user"
         }
     ]
 }
